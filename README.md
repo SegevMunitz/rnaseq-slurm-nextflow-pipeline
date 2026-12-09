@@ -505,7 +505,7 @@ If missing, install Nextflow and re-run.
 ---
 
 **Pipeline Version:** 2.1 
-**Last Updated:** February 2025
+**Last Updated:** February 2026
 
 
 
